@@ -11,7 +11,7 @@ export default function VideoBackground() {
         loop
         playsInline
       >
-        <source src="/mindset-bg.mp4" type="video/mp4" />
+        <source src={`${import.meta.env.BASE_URL}mindset-bg.mp4`} type="video/mp4" />
       </video>
       <div className="video-bg-overlay" />
     </div>

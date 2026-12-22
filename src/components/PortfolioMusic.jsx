@@ -60,7 +60,7 @@ export default function PortfolioMusic() {
   return (
     <>
       <audio ref={audioRef} preload="auto">
-        <source src="/mindset-runaway.m4a" type="audio/mp4" />
+        <source src={`${import.meta.env.BASE_URL}mindset-runaway.m4a`} type="audio/mp4" />
       </audio>
       <button
         type="button"

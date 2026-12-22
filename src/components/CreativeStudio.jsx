@@ -45,19 +45,19 @@ const services = [
   { icon: Megaphone, title: "Content & campaign support", detail: "Content planning and creative ideas for consistent social media communication.", deliverables: "Content calendar · Creative concepts · Campaign assets" },
 ];
 
-const galleryItems = [
-  { category: "Canva design", title: "Food collage carousel", format: "Instagram carousel design", image: "/creative/food-collage-carousel.png", accent: "#EC4899" },
-  { category: "Campaign", title: "Secure the Future", format: "Cybersecurity summit poster", image: "/creative/secure-the-future.png", accent: "#22D3EE" },
-  { category: "Video", title: "Creative reel", format: "Short-form video edit", video: "/creative/creative-reel.mp4", accent: "#A78BFA" },
-  { category: "Branding", title: "Ember & Olive", format: "Restaurant promotional poster", image: "/creative/ember-olive-poster.png", accent: "#F59E0B" },
-  { category: "Canva design", title: "CyberKavach recruitment", format: "Cyber club campaign poster", image: "/creative/cyberkavach-interview.png", accent: "#60A5FA" },
-  { category: "Branding", title: "Afterglow", format: "Concept social poster", image: "/creative/social-poster-pack/Afterglow.png", accent: "#FB7185" },
-  { category: "Canva design", title: "Solea Skin", format: "Concept social poster", image: "/creative/social-poster-pack/Solea Skin.png", accent: "#F9A8D4" },
-  { category: "Campaign", title: "Forme Living", format: "Concept social poster", image: "/creative/social-poster-pack/Forme Living.png", accent: "#67E8F9" },
-  { category: "Branding", title: "Ember Olive collection", format: "Concept social poster", image: "/creative/social-poster-pack/Ember Olive.png", accent: "#FBBF24" },
-];
-
 const filters = ["All", "Canva design", "Campaign", "Video", "Branding"];
+const creativeAsset = (file) => `${import.meta.env.BASE_URL}creative/${file}`;
+const galleryItems = [
+  { category: "Canva design", title: "Food collage carousel", format: "Instagram carousel design", image: creativeAsset("food-collage-carousel.png"), accent: "#EC4899" },
+  { category: "Campaign", title: "Secure the Future", format: "Cybersecurity summit poster", image: creativeAsset("secure-the-future.png"), accent: "#22D3EE" },
+  { category: "Video", title: "Creative reel", format: "Short-form video edit", video: creativeAsset("creative-reel.mp4"), accent: "#A78BFA" },
+  { category: "Branding", title: "Ember & Olive", format: "Restaurant promotional poster", image: creativeAsset("ember-olive-poster.png"), accent: "#F59E0B" },
+  { category: "Canva design", title: "CyberKavach recruitment", format: "Cyber club campaign poster", image: creativeAsset("cyberkavach-interview.png"), accent: "#60A5FA" },
+  { category: "Branding", title: "Afterglow", format: "Concept social poster", image: creativeAsset("social-poster-pack/Afterglow.png"), accent: "#FB7185" },
+  { category: "Canva design", title: "Solea Skin", format: "Concept social poster", image: creativeAsset("social-poster-pack/Solea Skin.png"), accent: "#F9A8D4" },
+  { category: "Campaign", title: "Forme Living", format: "Concept social poster", image: creativeAsset("social-poster-pack/Forme Living.png"), accent: "#67E8F9" },
+  { category: "Branding", title: "Ember Olive collection", format: "Concept social poster", image: creativeAsset("social-poster-pack/Ember Olive.png"), accent: "#FBBF24" },
+];
 
 export default function CreativeStudio() {
   const [activeFilter, setActiveFilter] = useState("All");

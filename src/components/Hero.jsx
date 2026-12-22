@@ -286,7 +286,7 @@ export default function Hero({ visible }) {
             </span>
           </button>
           <a
-            href="/resume.pdf"
+            href={`${import.meta.env.BASE_URL}resume.pdf`}
             download
             className="btn-outline"
             style={{ textDecoration: "none" }}

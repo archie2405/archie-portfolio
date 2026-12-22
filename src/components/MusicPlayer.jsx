@@ -261,8 +261,8 @@ export default function MusicPlayer() {
         loop
         preload="auto"
       >
-        <source src="/background-music.mp3" type="audio/mpeg" />
-        <source src="/ambient.mp3" type="audio/mpeg" />
+        <source src={`${import.meta.env.BASE_URL}background-music.mp3`} type="audio/mpeg" />
+        <source src={`${import.meta.env.BASE_URL}ambient.mp3`} type="audio/mpeg" />
       </audio>
 
       {/* Small floating icon-only control in bottom-right corner */}
