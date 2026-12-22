@@ -108,7 +108,7 @@ export default function Hero({ visible }) {
         justifyContent: "center",
         position: "relative",
         zIndex: 10,
-        padding: "0 1.5rem",
+        padding: "5.25rem 1.5rem 2.5rem",
         overflow: "hidden",
       }}
     >

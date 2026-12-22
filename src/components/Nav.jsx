@@ -95,6 +95,7 @@ export default function Nav({ theme, onToggleTheme }) {
       }}
     >
       <div
+        className="nav-inner"
         style={{
           maxWidth:       1280,
           margin:         "0 auto",

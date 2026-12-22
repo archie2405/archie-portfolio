@@ -218,6 +218,178 @@ p, input, textarea, a {
   }
 }
 
+/* ─── Mobile layout ───────────────────────────────── */
+@media (max-width: 767px) {
+  html,
+  body,
+  #root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  section[id] {
+    scroll-margin-top: 64px;
+  }
+
+  .section-padding {
+    padding: 4.25rem 1rem;
+  }
+
+  .nav-inner {
+    height: 64px !important;
+    padding: 0 1rem !important;
+  }
+
+  #hero {
+    min-height: 100svh !important;
+    min-height: 100dvh !important;
+    padding: 5.25rem 1rem 3.25rem !important;
+  }
+
+  #hero h1 {
+    font-size: clamp(2.15rem, 12vw, 3.25rem) !important;
+    line-height: 0.98 !important;
+  }
+
+  #hero h2.hero-name {
+    font-size: 1.05rem !important;
+    letter-spacing: 0.07em !important;
+  }
+
+  #hero .role-typewriter {
+    min-height: 2.8em;
+    font-size: 0.82rem !important;
+  }
+
+  #hero > div > div:first-child > span {
+    max-width: calc(100vw - 2.25rem);
+    justify-content: center;
+    font-size: 0.68rem !important;
+    text-align: center;
+  }
+
+  #hero [class*="btn-"],
+  #hero a[class*="btn-"] {
+    min-height: 44px;
+  }
+
+  #hero > div > div:last-of-type {
+    width: 100%;
+  }
+
+  #hero > div > div:last-of-type > button,
+  #hero > div > div:last-of-type > a {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  #hero > div > div[style*="bottom"] {
+    bottom: -4.25rem !important;
+  }
+
+  .glass-card {
+    border-radius: 14px;
+  }
+
+  .glass-card > div {
+    max-width: 100%;
+  }
+
+  #about .glass-card {
+    padding: 1.25rem !important;
+  }
+
+  #about .glass-card > div:last-child {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  #about .glass-card > div:last-child > div:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .creative-gallery {
+    gap: 0.75rem;
+  }
+
+  .creative-gallery-tile,
+  .creative-gallery-tile:nth-child(n) {
+    min-height: 220px;
+  }
+
+  .creative-lightbox {
+    padding: 0.75rem;
+  }
+
+  .creative-lightbox-close {
+    top: -6px;
+    right: -6px;
+  }
+
+  .creative-lightbox-media {
+    height: min(68svh, 620px);
+  }
+
+  .creative-filter {
+    width: 100%;
+  }
+
+  .creative-filter button {
+    min-height: 40px;
+  }
+
+  .creative-tools {
+    align-items: flex-start;
+  }
+
+  #contact [style*="gridTemplateColumns"],
+  #credentials [style*="gridTemplateColumns"],
+  #live-activity [style*="gridTemplateColumns"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  .video-bg {
+    object-position: center;
+  }
+
+  .hello-intro-skip {
+    right: 1rem;
+    bottom: calc(1rem + env(safe-area-inset-bottom));
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
+  }
+}
+
+@media (max-width: 380px) {
+  .section-padding {
+    padding-inline: 0.75rem;
+  }
+
+  #hero {
+    padding-inline: 0.75rem !important;
+  }
+
+  #hero h1 {
+    font-size: 2.05rem !important;
+  }
+
+  #hero h2.hero-name {
+    font-size: 0.9rem !important;
+  }
+
+  .nav-inner {
+    padding-inline: 0.75rem !important;
+  }
+}
+
 @media (min-width: 1280px) {
   .section-padding {
     padding: 10rem 6rem;
